@@ -1,0 +1,448 @@
+/* ===================================================
+   CAMPUS CONNECT — HOME PAGE STYLES
+   =================================================== */
+
+/* ─── HERO ─── */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: var(--gradient-hero);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(108, 92, 231, 0.15);
+    border: 1px solid rgba(108, 92, 231, 0.3);
+    border-radius: 30px;
+    padding: 0.4rem 1rem;
+    font-family: var(--font-accent);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--electric-purple-light);
+    margin-bottom: 1.5rem;
+    animation: badge-pulse 3s ease-in-out infinite;
+}
+
+@keyframes badge-pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(108, 92, 231, 0.3);
+    }
+
+    50% {
+        box-shadow: 0 0 0 8px rgba(108, 92, 231, 0);
+    }
+}
+
+.badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--mint-green);
+    animation: pulse-dot 2s ease-in-out infinite;
+}
+
+.hero-title {
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+.hero-title .line1 {
+    display: block;
+    color: var(--white);
+}
+
+.hero-title .line2 {
+    display: block;
+}
+
+.hero-title .line3 {
+    display: block;
+    color: var(--white-60);
+    font-size: 0.6em;
+    font-weight: 400;
+    margin-top: 0.3em;
+}
+
+.hero-desc {
+    font-size: 1.15rem;
+    color: var(--white-60);
+    max-width: 520px;
+    margin-bottom: 2.5rem;
+    line-height: 1.75;
+}
+
+.hero-cta {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+}
+
+.hero-trust {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.trust-avatars {
+    display: flex;
+    align-items: center;
+}
+
+.trust-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid var(--deep-indigo-darker);
+    margin-left: -10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    background: var(--gradient-primary);
+}
+
+.trust-avatar:first-child {
+    margin-left: 0;
+}
+
+.trust-text {
+    font-size: 0.85rem;
+    color: var(--white-60);
+}
+
+.trust-text strong {
+    color: var(--white);
+}
+
+.hero-visual {
+    position: relative;
+    z-index: 2;
+    perspective: 1000px;
+}
+
+.hero-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+/* Floating notification cards */
+.hero-notification {
+    position: absolute;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: var(--glass-blur);
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-width: 220px;
+    max-width: 320px;
+    animation: float-notif 5s ease-in-out infinite;
+    z-index: 3;
+}
+
+.notif-1 {
+    top: -20px;
+    right: -30px;
+    animation-delay: 0s;
+}
+
+.notif-2 {
+    bottom: 40px;
+    left: -40px;
+    animation-delay: 1.5s;
+}
+
+.notif-3 {
+    top: 40%;
+    right: -50px;
+    animation-delay: 3s;
+}
+
+@keyframes float-notif {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.notif-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.notif-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.notif-title {
+    font-family: var(--font-accent);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 0.2rem;
+    line-height: 1.2;
+}
+
+.notif-sub {
+    font-size: 0.7rem;
+    color: var(--white-60);
+    line-height: 1.3;
+}
+
+/* ─── PLATFORM OVERVIEW ─── */
+.overview-section {
+    background: linear-gradient(180deg, var(--deep-indigo-darker) 0%, var(--deep-indigo) 100%);
+}
+
+.user-type-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.user-type-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: all var(--transition-spring);
+    cursor: default;
+    position: relative;
+    overflow: hidden;
+}
+
+.user-type-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.user-type-card.student::before {
+    background: var(--gradient-primary);
+}
+
+.user-type-card.faculty::before {
+    background: var(--gradient-coral);
+}
+
+.user-type-card.admin::before {
+    background: var(--gradient-mint);
+}
+
+.user-type-card.startup::before {
+    background: linear-gradient(135deg, #FFD93D, #FF6B6B);
+}
+
+.user-type-card:hover::before {
+    opacity: 1;
+}
+
+.user-type-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(108, 92, 231, 0.3);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.user-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.user-type-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.75rem;
+}
+
+.user-count {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 800;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.25rem;
+}
+
+/* ─── FEATURES GRID ─── */
+.features-section {
+    background: var(--deep-indigo);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+/* ─── STATS SECTION ─── */
+.stats-section {
+    background: linear-gradient(135deg, var(--deep-indigo) 0%, var(--deep-indigo-darker) 100%);
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    align-items: stretch;
+}
+
+.stat-card {
+    text-align: center;
+    padding: 3rem 1.5rem;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    transition: all var(--transition-base);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    min-height: 220px;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(108, 92, 231, 0.05) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(108, 92, 231, 0.3);
+}
+
+.stat-icon {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--electric-purple-light);
+    height: 3rem;
+    width: 3rem;
+}
+
+/* ─── CTA SECTION ─── */
+.cta-section {
+    background: linear-gradient(135deg, rgba(108, 92, 231, 0.15) 0%, rgba(0, 194, 255, 0.08) 100%);
+    border-top: 1px solid var(--glass-border);
+    border-bottom: 1px solid var(--glass-border);
+    padding: 80px 0;
+}
+
+.cta-inner {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.cta-inner h2 {
+    margin-bottom: 1rem;
+}
+
+.cta-inner p {
+    margin-bottom: 2.5rem;
+    font-size: 1.1rem;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .hero-layout {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .hero-visual {
+        display: none;
+    }
+
+    .user-type-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+        padding: 0 1rem;
+    }
+
+    .stat-number {
+        font-size: 2rem !important;
+    }
+
+    .stat-card {
+        padding: 1.5rem 1rem;
+        min-height: 160px;
+    }
+}
+
+@media (max-width: 480px) {
+    .user-type-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+}

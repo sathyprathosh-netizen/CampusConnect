@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events Platform — Campus Connect</title>
+    <meta name="description"
+        content="Discover campus events, workshops, hackathons, seminars, and cultural fests through Campus Connect's events platform." />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236C5CE7'/><text y='24' x='4' font-family='Arial' font-size='20' fill='white'>S</text></svg>" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="navbar-brand">
+            <div class="brand-icon"><span class="material-symbols-outlined">school</span></div><span
+                class="brand-text">CampusConnect</span>
+        </a>
+        <ul class="navbar-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="students.html" class="nav-link">Students</a></li>
+            <li><a href="startups.html" class="nav-link">Startups</a></li>
+            <li><a href="communities.html" class="nav-link">Communities</a></li>
+            <li><a href="events.html" class="nav-link">Events</a></li>
+            <li><a href="careers.html" class="nav-link">Careers</a></li>
+            <li><a href="admin.html" class="nav-link">Admin</a></li>
+            <li><a href="platform.html" class="nav-link">Platform</a></li>
+            <li><a href="contact.html" class="nav-link navbar-cta">Enquire Now</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger"
+            aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+
+    <section class="page-hero" style="background:linear-gradient(135deg,#13162d 0%,#1B1F3B 50%,#1f1840 100%);">
+        <div class="bg-orb bg-orb-1" style="background:var(--soft-coral);"></div>
+        <div class="bg-orb bg-orb-2" style="background:var(--neon-blue);"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="section-label reveal">Campus Events</span>
+                <h1 class="reveal delay-1"><span class="material-symbols-outlined"
+                        style="font-size: 3rem; vertical-align: middle; margin-right: 10px; color: var(--soft-coral)">calendar_month</span>
+                    Never Miss a <span class="gradient-text">Campus Moment</span></h1>
+                <p class="reveal delay-2">Workshops, hackathons, seminars, fests — all discoverable, registerable, and
+                    trackable in one living campus calendar.</p>
+                <div style="display:flex;gap:2rem;justify-content:center;margin-top:2.5rem;flex-wrap:wrap;"
+                    class="reveal delay-3">
+                    <div style="text-align:center;">
+                        <div class="stat-number" data-target="340" data-suffix="+">0</div>
+                        <div class="stat-label">Monthly Events</div>
+                    </div>
+                    <div style="text-align:center;">
+                        <div class="stat-number" data-target="25000" data-suffix="+">0</div>
+                        <div class="stat-label">Registrations/Mo</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EVENT TYPES -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">What's On</span>
+                <h2 class="reveal delay-1">All Types of <span class="gradient-text">Campus Events</span></h2>
+            </div>
+            <div class="grid-4">
+                <div class="feature-card reveal delay-1" style="text-align:center;">
+                    <div class="material-symbols-outlined"
+                        style="font-size:2.5rem;margin-bottom:1rem;color:var(--neon-blue)">terminal</div>
+                    <h3 style="font-size:1.1rem;">Hackathons</h3>
+                    <p style="font-size:0.85rem;">48-hour build challenges with prizes, mentors, and real problem
+                        statements from companies.</p>
+                </div>
+                <div class="feature-card reveal delay-2" style="text-align:center;">
+                    <div class="material-symbols-outlined"
+                        style="font-size:2.5rem;margin-bottom:1rem;color:var(--electric-purple-light)">mic</div>
+                    <h3 style="font-size:1.1rem;">Workshops</h3>
+                    <p style="font-size:0.85rem;">Skill-building sessions by industry experts on trending topics: AI,
+                        design, finance, and more.</p>
+                </div>
+                <div class="feature-card reveal delay-3" style="text-align:center;">
+                    <div class="material-symbols-outlined"
+                        style="font-size:2.5rem;margin-bottom:1rem;color:var(--mint-green)">school</div>
+                    <h3 style="font-size:1.1rem;">Seminars</h3>
+                    <p style="font-size:0.85rem;">Academic and professional seminars by guest lecturers, researchers,
+                        and industry leaders.</p>
+                </div>
+                <div class="feature-card reveal delay-4" style="text-align:center;">
+                    <div class="material-symbols-outlined"
+                        style="font-size:2.5rem;margin-bottom:1rem;color:var(--soft-coral)">celebration</div>
+                    <h3 style="font-size:1.1rem;">Cultural Fests</h3>
+                    <p style="font-size:0.85rem;">Annual fests, cultural nights, talent shows, and inter-college
+                        competitions — all in one feed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UPCOMING EVENTS -->
+    <section style="background:var(--deep-indigo);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Archive</span>
+                <h2 class="reveal delay-1">Events Highlight <span class="gradient-text">From the Past</span></h2>
+            </div>
+            <div class="grid-3">
+                <div class="event-card reveal delay-1">
+                    <div class="event-card-header" style="padding-bottom:0.75rem;">
+                        <div class="event-date">
+                            <div class="day">15</div>
+                            <div class="month">Mar</div>
+                        </div>
+                        <div class="tag tag-purple" style="font-size:0.7rem;margin-bottom:0.5rem;">Hackathon</div>
+                        <h3 style="font-size:1.1rem;padding-right:60px;">InnovateX 2025</h3>
+                    </div>
+                    <div class="event-card-body">
+                        <p style="font-size:0.85rem;margin-bottom:1rem;">48-hour national-level hackathon with ₹5 Lakh
+                            in prizes. Open to all engineering students.</p>
+                        <div
+                            style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1rem;font-size:0.8rem;color:var(--white-60); align-items: center;">
+                            <span style="display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined"
+                                    style="font-size: 1rem; color: var(--soft-coral)">location_on</span> IIT
+                                Bangalore</span>
+                            <span style="display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined"
+                                    style="font-size: 1rem; color: var(--neon-blue)">group</span> 800 registered</span>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary"
+                            style="padding:0.5rem 1.2rem;font-size:0.85rem;width:100%;justify-content:center;">View
+                            Gallery</a>
+                    </div>
+                </div>
+                <div class="event-card reveal delay-2">
+                    <div class="event-card-header" style="padding-bottom:0.75rem;">
+                        <div class="event-date" style="background:var(--gradient-coral);">
+                            <div class="day">18</div>
+                            <div class="month">Mar</div>
+                        </div>
+                        <div class="tag tag-blue" style="font-size:0.7rem;margin-bottom:0.5rem;">Workshop</div>
+                        <h3 style="font-size:1.1rem;padding-right:60px;">AI for Everyone</h3>
+                    </div>
+                    <div class="event-card-body">
+                        <p style="font-size:0.85rem;margin-bottom:1rem;">A hands-on introduction to AI tools and GPT
+                            prompting for non-technical students. Free for all.</p>
+                        <div
+                            style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1rem;font-size:0.8rem;color:var(--white-60); align-items: center;">
+                            <span style="display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined"
+                                    style="font-size: 1rem; color: var(--soft-coral)">location_on</span> Online</span>
+                            <span style="display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined"
+                                    style="font-size: 1rem; color: var(--neon-blue)">group</span> 1,400 seats</span>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary"
+                            style="padding:0.5rem 1.2rem;font-size:0.85rem;width:100%;justify-content:center;">View
+                            Recording</a>
+                    </div>
+                </div>
+                <div class="event-card reveal delay-3">
+                    <div class="event-card-header" style="padding-bottom:0.75rem;">
+                        <div class="event-date" style="background:var(--gradient-mint);">
+                            <div class="day">22</div>
+                            <div class="month">Mar</div>
+                        </div>
+                        <div class="tag tag-mint" style="font-size:0.7rem;margin-bottom:0.5rem;">Cultural</div>
+                        <h3 style="font-size:1.1rem;padding-right:60px;">Spandan 2025</h3>
+                    </div>
+                    <div class="event-card-body">
+                        <p style="font-size:0.85rem;margin-bottom:1rem;">The flagship annual cultural festival with 50+
+                            events, 20 performances, and 5,000 attendees.</p>
+                        <div
+                            style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1rem;font-size:0.8rem;color:var(--white-60); align-items: center;">
+                            <span style="display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined"
+                                    style="font-size: 1rem; color: var(--soft-coral)">location_on</span> NIT
+                                Trichy</span>
+                            <span style="display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined"
+                                    style="font-size: 1rem; color: var(--neon-blue)">group</span> 5,000 attending</span>
+                        </div>
+                        <a href="contact.html" class="btn btn-primary"
+                            style="padding:0.5rem 1.2rem;font-size:0.85rem;width:100%;justify-content:center;">Explore
+                            Event</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EVENT TIMELINE -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">How It Works</span>
+                <h2 class="reveal delay-1">Event Journey — From <span class="gradient-text">Discovery to
+                        Engagement</span></h2>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:2rem;max-width:700px;margin:0 auto;">
+                <div class="highlight-box reveal delay-1 hover-slide-up"
+                    style="display:flex;gap:1.5rem;align-items:flex-start;">
+                    <div
+                        style="min-width:46px;height:46px;border-radius:50%;background:var(--gradient-primary);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1rem;flex-shrink:0;">
+                        1</div>
+                    <div>
+                        <h4 style="color:var(--white);margin-bottom:0.4rem;">Discover Events</h4>
+                        <p style="font-size:0.88rem;">Browse events by category, date, or college. Get AI
+                            recommendations based on your interests.</p>
+                    </div>
+                </div>
+                <div class="highlight-box reveal delay-2 hover-slide-up"
+                    style="display:flex;gap:1.5rem;align-items:flex-start;">
+                    <div
+                        style="min-width:46px;height:46px;border-radius:50%;background:var(--gradient-coral);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1rem;flex-shrink:0;">
+                        2</div>
+                    <div>
+                        <h4 style="color:var(--white);margin-bottom:0.4rem;">One-Click Register</h4>
+                        <p style="font-size:0.88rem;">Register using your existing campus profile. No forms. No
+                            repetition. Confirmations via email + app.</p>
+                    </div>
+                </div>
+                <div class="highlight-box reveal delay-3 hover-slide-up"
+                    style="display:flex;gap:1.5rem;align-items:flex-start;">
+                    <div
+                        style="min-width:46px;height:46px;border-radius:50%;background:var(--gradient-mint);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1rem;flex-shrink:0;">
+                        3</div>
+                    <div>
+                        <h4 style="color:var(--white);margin-bottom:0.4rem;">Attend & Engage</h4>
+                        <p style="font-size:0.88rem;">Access event materials, get live updates, participate in Q&As, and
+                            network with attendees.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-gradient"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="navbar-brand" style="margin-bottom:0.5rem;">
+                        <div class="brand-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem;color:white">school</span></div><span class="brand-text"
+                            style="font-size:1.4rem;font-family:var(--font-heading);font-weight:800;">CampusConnect</span>
+                    </div>
+                    <p class="brand-desc">Helping campuses run better events, together.</p>
+                    <div class="footer-social">
+                        <div class="social-icon">X</div>
+                        <div class="social-icon">in</div>
+                        <div class="social-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem">photo_camera</span></div>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="students.html">Students</a></li>
+                        <li><a href="startups.html">Startups</a></li>
+                        <li><a href="communities.html">Communities</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Institution</h4>
+                    <ul class="footer-links">
+                        <li><a href="admin.html">Admin</a></li>
+                        <li><a href="platform.html">Multi-College</a></li>
+                        <li><a href="contact.html">Enquiry</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@campusconnect.io">hello@campusconnect.io</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 CampusConnect Technologies Pvt. Ltd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

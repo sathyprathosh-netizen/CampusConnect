@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact & Demo — Campus Connect</title>
+    <meta name="description"
+        content="Request a free demo of Campus Connect or reach out about campus partnerships and institutional onboarding." />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236C5CE7'/><text y='24' x='4' font-family='Arial' font-size='20' fill='white'>S</text></svg>" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 1.25rem;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+        }
+
+        .contact-detail h4 {
+            color: var(--white);
+            margin-bottom: 0.25rem;
+            font-size: 0.95rem;
+        }
+
+        .contact-detail p {
+            font-size: 0.88rem;
+        }
+
+        .plan-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 2rem;
+            transition: all var(--transition-spring);
+        }
+
+        .plan-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(108, 92, 231, 0.4);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .plan-card.featured {
+            background: var(--gradient-card);
+            border-color: rgba(108, 92, 231, 0.3);
+            position: relative;
+        }
+
+        .plan-card.featured::before {
+            content: 'Most Popular';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gradient-primary);
+            border-radius: 20px;
+            padding: 0.25rem 1rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            font-family: var(--font-accent);
+            white-space: nowrap;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="navbar-brand">
+            <div class="brand-icon"><span class="material-symbols-outlined">school</span></div><span
+                class="brand-text">CampusConnect</span>
+        </a>
+        <ul class="navbar-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="students.html" class="nav-link">Students</a></li>
+            <li><a href="startups.html" class="nav-link">Startups</a></li>
+            <li><a href="communities.html" class="nav-link">Communities</a></li>
+            <li><a href="events.html" class="nav-link">Events</a></li>
+            <li><a href="careers.html" class="nav-link">Careers</a></li>
+            <li><a href="admin.html" class="nav-link">Admin</a></li>
+            <li><a href="platform.html" class="nav-link">Platform</a></li>
+            <li><a href="contact.html" class="nav-link navbar-cta">Enquire Now</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger"
+            aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+
+    <section class="page-hero"
+        style="background:linear-gradient(135deg,#0a0d1f 0%,#1B1F3B 60%,#111526 100%);min-height:55vh;">
+        <div class="bg-orb bg-orb-1" style="background:var(--electric-purple);right:-50px;top:-100px;"></div>
+        <div class="bg-orb bg-orb-2" style="background:var(--neon-blue);left:-100px;bottom:-50px;"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="section-label reveal">Get In Touch</span>
+                <h1 class="reveal delay-1"><span class="material-symbols-outlined"
+                        style="font-size: 3rem; vertical-align: middle; margin-right: 10px; color: var(--soft-coral)">mail</span>
+                    Let's <span class="gradient-text">Transform</span> Your Campus Digitally</h1>
+                <p class="reveal delay-2">Ready to see what Campus Connect can do for your institution? Reach out to our
+                    team for a personalized walkthrough or partnership enquiry.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section>
+        <div class="container">
+            <!-- Contact Info stays, but we'll center it if the form is gone, or keep it on one side -->
+            <div class="reveal-right" style="grid-column: 1 / -1; max-width: 800px; margin: 0 auto; width: 100%;">
+                <h2 style="margin-bottom:0.5rem; text-align: center;">Say <span class="gradient-text">Hello</span></h2>
+                <p style="margin-bottom:3rem; text-align: center;">Ready to digitize your campus? We're available across
+                    all channels to help you get started.</p>
+
+                <div class="contact-grid"
+                    style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; width: 100%;">
+                    <div class="contact-item glass-card hover-neon-border"
+                        style="padding: 1.5rem 0.75rem; flex-direction: column; align-items: center; text-align: center; min-width: 0;">
+                        <div class="contact-icon card-icon-purple"
+                            style="width:52px;height:52px;font-size:1.2rem; margin-bottom: 0.75rem;">
+                            <span class="material-symbols-outlined">mail</span>
+                        </div>
+                        <div class="contact-detail" style="width: 100%;">
+                            <h4 style="font-size: 0.9rem; margin-bottom: 0.5rem;">Email Us</h4>
+                            <p style="font-size: 0.75rem; word-break: break-all; line-height: 1.4;">
+                                hello@campusconnect.io</p>
+                            <p style="margin-top:0.25rem; font-size: 0.75rem; word-break: break-all; line-height: 1.4;">
+                                partnerships@campusconnect.io</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card hover-neon-border"
+                        style="padding: 1.5rem 0.75rem; flex-direction: column; align-items: center; text-align: center; min-width: 0;">
+                        <div class="contact-icon card-icon-blue"
+                            style="width:52px;height:52px;font-size:1.2rem; margin-bottom: 0.75rem;">
+                            <span class="material-symbols-outlined">call</span>
+                        </div>
+                        <div class="contact-detail" style="width: 100%;">
+                            <h4 style="font-size: 0.9rem; margin-bottom: 0.5rem;">Call Us</h4>
+                            <p style="font-size: 0.75rem; line-height: 1.4;">+91 98765 43210 (India)</p>
+                            <p style="margin-top:0.25rem; font-size: 0.75rem; line-height: 1.4;">Mon–Fri, 9 AM – 7 PM
+                                IST</p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card hover-neon-border"
+                        style="padding: 1.5rem 0.75rem; flex-direction: column; align-items: center; text-align: center; min-width: 0;">
+                        <div class="contact-icon card-icon-mint"
+                            style="width:52px;height:52px;font-size:1.2rem; margin-bottom: 0.75rem;">
+                            <span class="material-symbols-outlined">location_on</span>
+                        </div>
+                        <div class="contact-detail" style="width: 100%;">
+                            <h4 style="font-size: 0.9rem; margin-bottom: 0.5rem;">Visit Us</h4>
+                            <p style="font-size: 0.75rem; line-height: 1.4;">91SpringBoard, Koramangala</p>
+                            <p style="margin-top:0.25rem; font-size: 0.75rem; line-height: 1.4;">Bengaluru, Karnataka
+                                560034</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- PRICING PLANS -->
+    <section style="background:var(--deep-indigo);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Pricing</span>
+                <h2 class="reveal delay-1">Simple, Transparent <span class="gradient-text">Pricing</span></h2>
+                <p class="reveal delay-2">No hidden fees. Scale as your campus grows.</p>
+            </div>
+            <div class="grid-3">
+                <div class="plan-card reveal delay-1">
+                    <div style="margin-bottom:1.25rem;">
+                        <div class="tag tag-blue" style="font-size:0.75rem;margin-bottom:0.75rem;">Starter</div>
+                        <div
+                            style="font-family:var(--font-heading);font-size:2.2rem;font-weight:800;color:var(--white);">
+                            ₹2,999<span style="font-size:1rem;font-weight:400;color:var(--white-60);">/month</span>
+                        </div>
+                        <p style="font-size:0.85rem;margin-top:0.25rem;">Up to 2,000 students</p>
+                    </div>
+                    <ul style="list-style:none;display:flex;flex-direction:column;gap:0.7rem;margin-bottom:1.75rem;">
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);"><span class="material-symbols-outlined"
+                                    style="font-size: 1rem;">check</span></span>Student feed & profiles</li>
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>Event management</li>
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>Basic admin dashboard</li>
+                        <li style="font-size:0.88rem;color:var(--white-30);display:flex;gap:0.5rem;">
+                            <span class="material-symbols-outlined" style="font-size: 1rem;">close</span>Career hub
+                        </li>
+                        <li style="font-size:0.88rem;color:var(--white-30);display:flex;gap:0.5rem;">
+                            <span>✗</span>Startup hub
+                        </li>
+                    </ul>
+                    <a href="#contact-form" class="btn btn-secondary" style="width:100%;justify-content:center;">Get
+                        Started</a>
+                </div>
+                <div class="plan-card featured reveal delay-2" style="margin-top:-16px;">
+                    <div style="margin-bottom:1.25rem;margin-top:1rem;">
+                        <div class="tag tag-purple" style="font-size:0.75rem;margin-bottom:0.75rem;">Growth</div>
+                        <div
+                            style="font-family:var(--font-heading);font-size:2.2rem;font-weight:800;background:var(--gradient-primary);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">
+                            ₹7,999<span
+                                style="font-size:1rem;font-weight:400;-webkit-text-fill-color:var(--white-60);">/month</span>
+                        </div>
+                        <p style="font-size:0.85rem;margin-top:0.25rem;">Up to 15,000 students</p>
+                    </div>
+                    <ul style="list-style:none;display:flex;flex-direction:column;gap:0.7rem;margin-bottom:1.75rem;">
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>Everything in Starter</li>
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>Career hub & placements</li>
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>Startup Hub</li>
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>Community management</li>
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>Advanced analytics</li>
+                    </ul>
+                    <a href="#contact-form" class="btn btn-primary" style="width:100%;justify-content:center;">Start
+                        Free Trial</a>
+                </div>
+                <div class="plan-card reveal delay-3">
+                    <div style="margin-bottom:1.25rem;">
+                        <div class="tag tag-coral" style="font-size:0.75rem;margin-bottom:0.75rem;">Enterprise</div>
+                        <div
+                            style="font-family:var(--font-heading);font-size:2.2rem;font-weight:800;color:var(--white);">
+                            Custom</div>
+                        <p style="font-size:0.85rem;margin-top:0.25rem;">Unlimited students & campuses</p>
+                    </div>
+                    <ul style="list-style:none;display:flex;flex-direction:column;gap:0.7rem;margin-bottom:1.75rem;">
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>Everything in Growth</li>
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>Multi-campus network</li>
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>Dedicated success manager</li>
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>Custom integrations (ERP/LMS)</li>
+                        <li style="font-size:0.88rem;color:var(--white-60);display:flex;gap:0.5rem;"><span
+                                style="color:var(--mint-green);">✓</span>SLA & compliance support</li>
+                    </ul>
+                    <a href="#contact-form" class="btn btn-secondary" style="width:100%;justify-content:center;">Contact
+                        Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BADGES -->
+    <section style="padding:60px 0;">
+        <div class="container">
+            <div style="text-align:center;margin-bottom:3rem;">
+                <p
+                    style="color:var(--white-30);font-family:var(--font-accent);font-size:0.8rem;letter-spacing:0.15em;text-transform:uppercase;">
+                    Trusted by India's leading institutions</p>
+            </div>
+            <div class="marquee-wrapper" style="opacity:0.5;">
+                <div class="marquee-content">
+                    <div
+                        style="padding:0.75rem 1.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:10px;font-family:var(--font-accent);font-weight:700;font-size:0.9rem;">
+                        VIT University</div>
+                    <div
+                        style="padding:0.75rem 1.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:10px;font-family:var(--font-accent);font-weight:700;font-size:0.9rem;">
+                        SRM Institute</div>
+                    <div
+                        style="padding:0.75rem 1.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:10px;font-family:var(--font-accent);font-weight:700;font-size:0.9rem;">
+                        Manipal Academy</div>
+                    <div
+                        style="padding:0.75rem 1.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:10px;font-family:var(--font-accent);font-weight:700;font-size:0.9rem;">
+                        Amity University</div>
+                    <div
+                        style="padding:0.75rem 1.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:10px;font-family:var(--font-accent);font-weight:700;font-size:0.9rem;">
+                        BITS Pilani</div>
+                    <!-- Duplicated for infinite scroll -->
+                    <div
+                        style="padding:0.75rem 1.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:10px;font-family:var(--font-accent);font-weight:700;font-size:0.9rem;">
+                        VIT University</div>
+                    <div
+                        style="padding:0.75rem 1.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:10px;font-family:var(--font-accent);font-weight:700;font-size:0.9rem;">
+                        SRM Institute</div>
+                    <div
+                        style="padding:0.75rem 1.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:10px;font-family:var(--font-accent);font-weight:700;font-size:0.9rem;">
+                        Manipal Academy</div>
+                    <div
+                        style="padding:0.75rem 1.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:10px;font-family:var(--font-accent);font-weight:700;font-size:0.9rem;">
+                        Amity University</div>
+                    <div
+                        style="padding:0.75rem 1.5rem;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:10px;font-family:var(--font-accent);font-weight:700;font-size:0.9rem;">
+                        BITS Pilani</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-gradient"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="navbar-brand" style="margin-bottom:0.5rem;">
+                        <div class="brand-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem;color:white">school</span></div><span class="brand-text"
+                            style="font-size:1.4rem;font-family:var(--font-heading);font-weight:800;">CampusConnect</span>
+                    </div>
+                    <p class="brand-desc">The all-in-one digital campus ecosystem for the modern institution.</p>
+                    <div class="footer-social">
+                        <div class="social-icon">X</div>
+                        <div class="social-icon">in</div>
+                        <div class="social-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem">photo_camera</span></div>
+                        <div class="social-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem">play_circle</span></div>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="students.html">Students</a></li>
+                        <li><a href="startups.html">Startups</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Institution</h4>
+                    <ul class="footer-links">
+                        <li><a href="admin.html">Admin</a></li>
+                        <li><a href="platform.html">Multi-College</a></li>
+                        <li><a href="contact.html">Enquiry</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@campusconnect.io">hello@campusconnect.io</a></li>
+                        <li><a href="#">+91 98765 43210</a></li>
+                        <li><a href="#">Bengaluru, India</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 CampusConnect Technologies Pvt. Ltd. All rights reserved.</p>
+                <div style="display:flex;gap:1.5rem;">
+                    <a href="#" style="font-size:0.85rem;color:var(--white-30);"
+                        onmouseover="this.style.color='var(--white)'"
+                        onmouseout="this.style.color='var(--white-30)'">Privacy</a>
+                    <a href="#" style="font-size:0.85rem;color:var(--white-30);"
+                        onmouseover="this.style.color='var(--white)'"
+                        onmouseout="this.style.color='var(--white-30)'">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

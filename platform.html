@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multi-College Platform — Campus Connect</title>
+    <meta name="description"
+        content="Campus Connect's super-admin multi-college platform enables institution networks to manage, govern, and scale digital campus experiences at scale." />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236C5CE7'/><text y='24' x='4' font-family='Arial' font-size='20' fill='white'>S</text></svg>" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="navbar-brand">
+            <div class="brand-icon"><span class="material-symbols-outlined">school</span></div><span
+                class="brand-text">CampusConnect</span>
+        </a>
+        <ul class="navbar-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="students.html" class="nav-link">Students</a></li>
+            <li><a href="startups.html" class="nav-link">Startups</a></li>
+            <li><a href="communities.html" class="nav-link">Communities</a></li>
+            <li><a href="events.html" class="nav-link">Events</a></li>
+            <li><a href="careers.html" class="nav-link">Careers</a></li>
+            <li><a href="admin.html" class="nav-link">Admin</a></li>
+            <li><a href="platform.html" class="nav-link">Platform</a></li>
+            <li><a href="contact.html" class="nav-link navbar-cta">Enquire Now</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger"
+            aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+
+    <section class="page-hero"
+        style="background:linear-gradient(135deg,#0b0e22 0%,#1B1F3B 60%,#131830 100%);min-height:70vh;">
+        <div class="bg-orb bg-orb-1" style="background:var(--neon-blue);width:600px;height:600px;"></div>
+        <div class="bg-orb bg-orb-2" style="background:var(--electric-purple);"></div>
+        <canvas id="hero-canvas"></canvas>
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="section-label reveal">For University Networks</span>
+                <h1 class="reveal delay-1"><span class="material-symbols-outlined"
+                        style="font-size: 3rem; vertical-align: middle; margin-right: 10px; color: var(--neon-blue)">language</span>
+                    One Platform, <span class="gradient-text">Unlimited Campuses</span></h1>
+                <p class="reveal delay-2">The super-admin control layer for university systems, education groups, and
+                    multi-campus networks — governance, insights, and onboarding at scale.</p>
+                <div style="display:flex;gap:2rem;justify-content:center;margin-top:2.5rem;flex-wrap:wrap;"
+                    class="reveal delay-3">
+                    <div style="text-align:center;">
+                        <div class="stat-number" data-target="120" data-suffix="+">0</div>
+                        <div class="stat-label">Colleges Live</div>
+                    </div>
+                    <div style="text-align:center;">
+                        <div class="stat-number" data-target="15" data-suffix="+">0</div>
+                        <div class="stat-label">University Networks</div>
+                    </div>
+                    <div style="text-align:center;">
+                        <div class="stat-number" data-target="3" data-suffix=" Countries">0</div>
+                        <div class="stat-label">Active In</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLATFORM ARCHITECTURE -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Architecture</span>
+                <h2 class="reveal delay-1">A Layered Ecosystem <span class="gradient-text">Built to Scale</span></h2>
+            </div>
+            <div class="architecture-layers">
+                <div class="glass-card layer-card tier-1 reveal delay-1">
+                    <div
+                        style="min-width:60px;height:60px;border-radius:18px;background:var(--gradient-primary);display:flex;align-items:center;justify-content:center;font-size:1.8rem;flex-shrink:0;">
+                        <span class="material-symbols-outlined" style="color: white; font-size: 2rem;">language</span>
+                    </div>
+                    <div style="flex:1;">
+                        <h3 style="margin-bottom:0.6rem;">Super Admin Layer</h3>
+                        <p style="font-size:0.9rem;">University-level oversight with cross-campus analytics, governance
+                            tools, and platform configuration. Manage all child campuses from a single pane of glass.
+                        </p>
+                    </div>
+                    <div class="tag tag-purple" style="white-space:nowrap;flex-shrink:0;">Tier 1</div>
+                </div>
+                <div class="glass-card layer-card tier-2 reveal delay-2">
+                    <div
+                        style="min-width:60px;height:60px;border-radius:18px;background:var(--gradient-coral);display:flex;align-items:center;justify-content:center;font-size:1.8rem;flex-shrink:0;">
+                        <span class="material-symbols-outlined"
+                            style="color: white; font-size: 2rem;">account_balance</span>
+                    </div>
+                    <div style="flex:1;">
+                        <h3 style="margin-bottom:0.6rem;">College Admin Layer</h3>
+                        <p style="font-size:0.9rem;">Per-campus administration for events, placements, student
+                            management, and community moderation. Full control with policy guardrails set by the super
+                            admin.</p>
+                    </div>
+                    <div class="tag tag-blue" style="white-space:nowrap;flex-shrink:0;">Tier 2</div>
+                </div>
+                <div class="glass-card layer-card tier-3 reveal delay-3">
+                    <div
+                        style="min-width:60px;height:60px;border-radius:18px;background:var(--gradient-mint);display:flex;align-items:center;justify-content:center;font-size:1.8rem;flex-shrink:0;">
+                        <span class="material-symbols-outlined" style="color: white; font-size: 2rem;">school</span>
+                    </div>
+                    <div style="flex:1;">
+                        <h3 style="margin-bottom:0.6rem;">Student & Faculty Layer</h3>
+                        <p style="font-size:0.9rem;">End-user experience — personalized, powerful, and controlled by
+                            verified campus identity. All activity flows up to admin dashboards in real time.</p>
+                    </div>
+                    <div class="tag tag-mint" style="white-space:nowrap;flex-shrink:0;">Tier 3</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANIMATED NETWORK -->
+    <section id="network-map"
+        style="background:var(--deep-indigo);position:relative;overflow:hidden;padding-top:100px;">
+        <div class="container" style="position:relative;z-index:2;">
+            <div class="grid-2" style="align-items:center;gap:5rem;">
+                <div class="reveal-left">
+                    <span class="section-label">Network Map</span>
+                    <h2 style="margin-bottom:1.25rem;">A Living <span class="gradient-text">College Network</span></h2>
+                    <p style="margin-bottom:1.5rem;">Every campus on the platform is connected — sharing talent pools,
+                        job listings, and events across the network while maintaining individual identity.</p>
+                    <div style="display:flex;flex-direction:column;gap:1rem;">
+                        <div class="highlight-box hover-pulse-expand" style="display:flex;gap:1rem;align-items:center;">
+                            <span class="material-symbols-outlined"
+                                style="font-size:2rem;color:var(--neon-blue)">link</span>
+                            <div><strong style="color:var(--white);display:block;">Cross-Campus Visibility</strong>
+                                <p style="font-size:0.85rem;margin-top:0.1rem;">Students discover opportunities from
+                                    partner colleges in the university network.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-box hover-pulse-expand" style="display:flex;gap:1rem;align-items:center;">
+                            <span class="material-symbols-outlined"
+                                style="font-size:2rem;color:var(--electric-purple-light)">track_changes</span>
+                            <div><strong style="color:var(--white);display:block;">Shared Talent Pool</strong>
+                                <p style="font-size:0.85rem;margin-top:0.1rem;">Companies see talent from all partner
+                                    campuses in a unified recruiter portal.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-box hover-pulse-expand" style="display:flex;gap:1rem;align-items:center;">
+                            <span class="material-symbols-outlined"
+                                style="font-size:2rem;color:var(--soft-coral)">analytics</span>
+                            <div><strong style="color:var(--white);display:block;">Consolidated Analytics</strong>
+                                <p style="font-size:0.85rem;margin-top:0.1rem;">University-wide dashboards with
+                                    drill-down by campus, department, or cohort.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal-right" style="position:relative;height:380px;">
+                    <canvas id="network-canvas"
+                        style="width:100%;height:380px;border-radius:24px;background:rgba(255,255,255,0.03);border:1px solid var(--glass-border);display:block;"></canvas>
+                    <div
+                        style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;">
+                        <div class="material-symbols-outlined"
+                            style="font-size:3rem;margin-bottom:0.3rem;color:var(--neon-blue)">language</div>
+                        <div style="font-family:var(--font-accent);font-size:0.75rem;color:var(--white-60);">University
+                            Network</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUPER ADMIN FEATURES -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Super Admin</span>
+                <h2 class="reveal delay-1">Platform <span class="gradient-text">Governance</span> Features</h2>
+            </div>
+            <div class="grid-4">
+                <div class="feature-card reveal delay-1" style="text-align:center;">
+                    <div class="material-symbols-outlined"
+                        style="font-size:2.5rem;margin-bottom:1rem;color:var(--soft-coral)">account_balance</div>
+                    <h3 style="font-size:1rem;">Institution Onboarding</h3>
+                    <p style="font-size:0.85rem;">Onboard new colleges to the network in under 30 minutes with guided
+                        setup and automated account provisioning.</p>
+                </div>
+                <div class="feature-card reveal delay-2" style="text-align:center;">
+                    <div class="material-symbols-outlined"
+                        style="font-size:2.5rem;margin-bottom:1rem;color:var(--electric-purple-light)">
+                        enhanced_encryption</div>
+                    <h3 style="font-size:1rem;">Policy Management</h3>
+                    <p style="font-size:0.85rem;">Set platform policies, content guidelines, and feature access levels
+                        across all campuses in the network.</p>
+                </div>
+                <div class="feature-card reveal delay-3" style="text-align:center;">
+                    <div class="material-symbols-outlined"
+                        style="font-size:2.5rem;margin-bottom:1rem;color:var(--neon-blue)">analytics</div>
+                    <h3 style="font-size:1rem;">Network Analytics</h3>
+                    <p style="font-size:0.85rem;">Aggregate data across all campuses for benchmarking, reporting to
+                        governing bodies, and strategic planning.</p>
+                </div>
+                <div class="feature-card reveal delay-4" style="text-align:center;">
+                    <div class="material-symbols-outlined"
+                        style="font-size:2.5rem;margin-bottom:1rem;color:var(--mint-green)">verified_user</div>
+                    <h3 style="font-size:1rem;">Compliance Tools</h3>
+                    <p style="font-size:0.85rem;">FERPA, GDPR, and UGC compliance built in. Audit logs, data residency
+                        controls, and privacy dashboards included.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section
+        style="background:linear-gradient(135deg,rgba(108,92,231,0.15) 0%,rgba(0,194,255,0.08) 100%);padding:80px 0;">
+        <div class="container">
+            <div style="text-align:center;max-width:640px;margin:0 auto;">
+                <span class="section-label reveal">Join the Network</span>
+                <h2 class="reveal delay-1">Ready to Transform Your <span class="gradient-text">University
+                        Network?</span></h2>
+                <p class="reveal delay-2" style="margin-bottom:2.5rem;">Talk to our enterprise team about a custom
+                    multi-campus deployment for your institution group.</p>
+                <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;" class="reveal delay-3">
+                    <a href="contact.html" class="btn btn-primary">Schedule a Platform Demo</a>
+                    <a href="about.html" class="btn btn-secondary">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-gradient"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="navbar-brand" style="margin-bottom:0.5rem;">
+                        <div class="brand-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem;color:white">school</span></div><span class="brand-text"
+                            style="font-size:1.4rem;font-family:var(--font-heading);font-weight:800;">CampusConnect</span>
+                    </div>
+                    <p class="brand-desc">Scaling campus digital transformation for university networks.</p>
+                    <div class="footer-social">
+                        <div class="social-icon">X</div>
+                        <div class="social-icon">in</div>
+                        <div class="social-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem">photo_camera</span></div>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="students.html">Students</a></li>
+                        <li><a href="startups.html">Startups</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Institution</h4>
+                    <ul class="footer-links">
+                        <li><a href="admin.html">Admin</a></li>
+                        <li><a href="platform.html">Multi-College</a></li>
+                        <li><a href="contact.html">Enquiry</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@campusconnect.io">hello@campusconnect.io</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 CampusConnect Technologies Pvt. Ltd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

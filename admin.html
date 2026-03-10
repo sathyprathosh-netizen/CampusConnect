@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard — Campus Connect</title>
+    <meta name="description"
+        content="Powerful admin tools for campus management — student oversight, event publishing, career postings, and community moderation all in one dashboard." />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236C5CE7'/><text y='24' x='4' font-family='Arial' font-size='20' fill='white'>S</text></svg>" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="navbar-brand">
+            <div class="brand-icon"><span class="material-symbols-outlined">school</span></div><span
+                class="brand-text">CampusConnect</span>
+        </a>
+        <ul class="navbar-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="students.html" class="nav-link">Students</a></li>
+            <li><a href="startups.html" class="nav-link">Startups</a></li>
+            <li><a href="communities.html" class="nav-link">Communities</a></li>
+            <li><a href="events.html" class="nav-link">Events</a></li>
+            <li><a href="careers.html" class="nav-link">Careers</a></li>
+            <li><a href="admin.html" class="nav-link">Admin</a></li>
+            <li><a href="platform.html" class="nav-link">Platform</a></li>
+            <li><a href="contact.html" class="nav-link navbar-cta">Enquire Now</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger"
+            aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+
+    <section class="page-hero" style="background:linear-gradient(135deg,#0e1129 0%,#1B1F3B 50%,#14203a 100%);">
+        <div class="bg-orb bg-orb-1"></div>
+        <div class="bg-orb bg-orb-2" style="background:var(--mint-green);"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="section-label reveal">For Administrators</span>
+                <h1 class="reveal delay-1"><span class="material-symbols-outlined"
+                        style="font-size: 3rem; vertical-align: middle; margin-right: 10px; color: var(--soft-coral)">settings</span>
+                    Total Campus <span class="gradient-text">Control</span></h1>
+                <p class="reveal delay-2">One unified dashboard to manage students, events, placements, and communities
+                    — with real-time insights and intelligent automation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DASHBOARD MOCKUP -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Live Dashboard</span>
+                <h2 class="reveal delay-1">Your Campus at a <span class="gradient-text">Glance</span></h2>
+            </div>
+
+            <!-- Dashboard Widget Grid -->
+            <div class="grid-4" style="margin-bottom:2rem;">
+                <div class="dashboard-widget reveal delay-1">
+                    <div class="widget-header">
+                        <span class="widget-title">Active Students</span>
+                        <span class="material-symbols-outlined">group</span>
+                    </div>
+                    <div class="widget-value" data-target="12847">12,847</div>
+                    <div class="widget-badge" style="margin-top:0.5rem;">↑ 18.5%</div>
+                    <div class="progress-bar" style="margin-top:0.75rem;">
+                        <div class="progress-fill" data-width="82%" style="width:0;"></div>
+                    </div>
+                </div>
+                <div class="dashboard-widget reveal delay-2">
+                    <div class="widget-header">
+                        <span class="widget-title">Opportunities</span>
+                        <span class="material-symbols-outlined">work</span>
+                    </div>
+                    <div class="widget-value">3,240</div>
+                    <div class="widget-badge" style="margin-top:0.5rem;">↑ 24%</div>
+                    <div class="progress-bar" style="margin-top:0.75rem;">
+                        <div class="progress-fill" data-width="60%" style="width:0;background:var(--gradient-coral);">
+                        </div>
+                    </div>
+                </div>
+                <div class="dashboard-widget reveal delay-3">
+                    <div class="widget-header">
+                        <span class="widget-title">Campus Engagement</span>
+                        <span class="material-symbols-outlined">analytics</span>
+                    </div>
+                    <div class="widget-value">92%</div>
+                    <div class="widget-badge" style="margin-top:0.5rem;">↑ 5.2% this week</div>
+                    <div class="progress-bar" style="margin-top:0.75rem;">
+                        <div class="progress-fill" data-width="92%" style="width:0;background:var(--gradient-mint);">
+                        </div>
+                    </div>
+                </div>
+                <div class="dashboard-widget reveal delay-4">
+                    <div class="widget-header">
+                        <span class="widget-title">Quick Stats</span>
+                        <span class="material-symbols-outlined">query_stats</span>
+                    </div>
+                    <div class="sub-stats-grid">
+                        <div class="sub-stat-item">
+                            <span class="sub-stat-label">📅 Events</span>
+                            <span class="sub-stat-value">48</span>
+                        </div>
+                        <div class="sub-stat-item">
+                            <span class="sub-stat-label">🚀 Startups</span>
+                            <span class="sub-stat-value">23</span>
+                        </div>
+                        <div class="sub-stat-item">
+                            <span class="sub-stat-label">💼 Jobs</span>
+                            <span class="sub-stat-value">180</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADMIN CAPABILITIES -->
+    <section style="background:var(--deep-indigo);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Capabilities</span>
+                <h2 class="reveal delay-1">Everything an Admin <span class="gradient-text">Needs</span></h2>
+            </div>
+            <div class="grid-2" style="gap:2rem;">
+                <div class="feature-card reveal delay-1">
+                    <div class="card-icon card-icon-purple"><span class="material-symbols-outlined">groups</span></div>
+                    <h3>Student Management</h3>
+                    <p style="margin-bottom:1rem;">Onboard, manage, and track all students from a single interface. View
+                        profiles, academic performance, and platform activity.</p>
+                    <ul style="list-style:none;display:flex;flex-direction:column;gap:0.5rem;">
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> Bulk CSV onboarding
+                        </li>
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> Department-wise filters
+                        </li>
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> Activity & engagement scores
+                        </li>
+                    </ul>
+                </div>
+                <div class="feature-card reveal delay-2">
+                    <div class="card-icon card-icon-blue"><span class="material-symbols-outlined">campaign</span></div>
+                    <h3>Event Publishing</h3>
+                    <p style="margin-bottom:1rem;">Create and publish campus events in minutes. Manage registrations,
+                        send reminders, and issue certificates automatically.</p>
+                    <ul style="list-style:none;display:flex;flex-direction:column;gap:0.5rem;">
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> Rich event builder
+                        </li>
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> QR check-in system
+                        </li>
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> Auto-certificate issuance
+                        </li>
+                    </ul>
+                </div>
+                <div class="feature-card reveal delay-3">
+                    <div class="card-icon card-icon-coral"><span class="material-symbols-outlined">work</span></div>
+                    <h3>Career Postings</h3>
+                    <p style="margin-bottom:1rem;">Collaborate with the placement cell to post and manage job and
+                        internship listings, track applications, and coordinate drives.</p>
+                    <ul style="list-style:none;display:flex;flex-direction:column;gap:0.5rem;">
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> Post roles with one click
+                        </li>
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> Application pipeline view
+                        </li>
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> Placement analytics exports
+                        </li>
+                    </ul>
+                </div>
+                <div class="feature-card reveal delay-4">
+                    <div class="card-icon card-icon-mint"><span
+                            class="material-symbols-outlined">admin_panel_settings</span></div>
+                    <h3>Community Moderation</h3>
+                    <p style="margin-bottom:1rem;">Oversee all campus communities, manage club registrations, approve
+                        posts, and maintain a safe, productive campus environment.</p>
+                    <ul style="list-style:none;display:flex;flex-direction:column;gap:0.5rem;">
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> Content moderation tools
+                        </li>
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> Community health metrics
+                        </li>
+                        <li style="font-size:0.85rem;color:var(--white-60);display:flex;gap:0.5rem;align-items:center;">
+                            <span style="color:var(--mint-green);">✓</span> Role-based access control
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANALYTICS PREVIEW -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Data Insights</span>
+                <h2 class="reveal delay-1">Make Smarter <span class="gradient-text">Campus Decisions</span></h2>
+            </div>
+            <div class="grid-3">
+                <div class="glass-card reveal delay-1" style="padding:2rem;">
+                    <h4 style="color:var(--white);margin-bottom:1.25rem;display:flex;align-items:center;gap:0.5rem;">
+                        <span class="material-symbols-outlined">analytics</span>
+                        Top Departments by Placement
+                    </h4>
+                    <div style="display:flex;flex-direction:column;gap:0.85rem;">
+                        <div>
+                            <div
+                                style="display:flex;justify-content:space-between;font-size:0.85rem;margin-bottom:4px;">
+                                <span style="color:var(--white-60);">Computer Science</span><span
+                                    style="color:var(--mint-green);">98%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="98%"
+                                    style="width:0;background:var(--gradient-mint);"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div
+                                style="display:flex;justify-content:space-between;font-size:0.85rem;margin-bottom:4px;">
+                                <span style="color:var(--white-60);">Electronics</span><span
+                                    style="color:var(--neon-blue);">91%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="91%" style="width:0;"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div
+                                style="display:flex;justify-content:space-between;font-size:0.85rem;margin-bottom:4px;">
+                                <span style="color:var(--white-60);">Mechanical</span><span
+                                    style="color:var(--electric-purple-light);">78%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="78%"
+                                    style="width:0;background:linear-gradient(90deg,var(--electric-purple),var(--electric-purple-light));">
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div
+                                style="display:flex;justify-content:space-between;font-size:0.85rem;margin-bottom:4px;">
+                                <span style="color:var(--white-60);">Civil</span><span
+                                    style="color:var(--soft-coral);">64%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="64%"
+                                    style="width:0;background:var(--gradient-coral);"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card reveal delay-2" style="padding:2rem;">
+                    <h4 style="color:var(--white);margin-bottom:1.25rem;">🎯 Engagement Highlights</h4>
+                    <div style="display:flex;flex-direction:column;gap:1rem;">
+                        <div style="display:flex;align-items:center;gap:1rem;">
+                            <div class="material-symbols-outlined" style="font-size:1.8rem;color:var(--neon-blue)">event
+                            </div>
+                            <div>
+                                <div style="font-size:0.85rem;color:var(--white);">Events attended/student</div>
+                                <div style="font-size:0.75rem;color:var(--white-60);">avg 4.2 events/semester</div>
+                            </div>
+                            <div style="margin-left:auto;color:var(--mint-green);font-weight:700;">↑28%</div>
+                        </div>
+                        <div style="display:flex;align-items:center;gap:1rem;">
+                            <div class="material-symbols-outlined"
+                                style="font-size:1.8rem;color:var(--electric-purple-light)">group</div>
+                            <div>
+                                <div style="font-size:0.85rem;color:var(--white);">Community participation</div>
+                                <div style="font-size:0.75rem;color:var(--white-60);">73% of students in 1+ groups</div>
+                            </div>
+                            <div style="margin-left:auto;color:var(--mint-green);font-weight:700;">↑15%</div>
+                        </div>
+                        <div style="display:flex;align-items:center;gap:1rem;">
+                            <div class="material-symbols-outlined" style="font-size:1.8rem;color:var(--soft-coral)">work
+                            </div>
+                            <div>
+                                <div style="font-size:0.85rem;color:var(--white);">Avg applications/student</div>
+                                <div style="font-size:0.75rem;color:var(--white-60);">3.8 applications per final-year
+                                </div>
+                            </div>
+                            <div style="margin-left:auto;color:var(--mint-green);font-weight:700;">↑41%</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-card reveal delay-3" style="padding:2rem;">
+                    <h4 style="color:var(--white);margin-bottom:1.25rem;">⚡ Quick Actions</h4>
+                    <div style="display:flex;flex-direction:column;gap:0.75rem;">
+                        <button class="btn btn-primary"
+                            style="width:100%;justify-content:flex-start;padding:0.6rem 1rem;font-size:0.85rem;"><span
+                                class="material-symbols-outlined"
+                                style="margin-right:8px;font-size:1.1rem">campaign</span>
+                            Publish Announcement</button>
+                        <button class="btn btn-secondary"
+                            style="width:100%;justify-content:flex-start;padding:0.6rem 1rem;font-size:0.85rem;"><span
+                                class="material-symbols-outlined" style="margin-right:8px;font-size:1.1rem">event</span>
+                            Create Event</button>
+                        <button class="btn btn-secondary"
+                            style="width:100%;justify-content:flex-start;padding:0.6rem 1rem;font-size:0.85rem;"><span
+                                class="material-symbols-outlined" style="margin-right:8px;font-size:1.1rem">work</span>
+                            Post
+                            Placement Drive</button>
+                        <button class="btn btn-secondary"
+                            style="width:100%;justify-content:flex-start;padding:0.6rem 1rem;font-size:0.85rem;"><span
+                                class="material-symbols-outlined"
+                                style="margin-right:8px;font-size:1.1rem">analytics</span>
+                            Export Reports</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-gradient"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="navbar-brand" style="margin-bottom:0.5rem;">
+                        <div class="brand-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem;color:white">school</span></div><span class="brand-text"
+                            style="font-size:1.4rem;font-family:var(--font-heading);font-weight:800;">CampusConnect</span>
+                    </div>
+                    <p class="brand-desc">Empowering campus administrators with intelligent tools.</p>
+                    <div class="footer-social">
+                        <div class="social-icon">X</div>
+                        <div class="social-icon">in</div>
+                        <div class="social-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem">photo_camera</span></div>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="students.html">Students</a></li>
+                        <li><a href="startups.html">Startups</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Institution</h4>
+                    <ul class="footer-links">
+                        <li><a href="admin.html">Admin</a></li>
+                        <li><a href="platform.html">Multi-College</a></li>
+                        <li><a href="contact.html">Enquiry</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@campusconnect.io">hello@campusconnect.io</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 CampusConnect Technologies Pvt. Ltd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

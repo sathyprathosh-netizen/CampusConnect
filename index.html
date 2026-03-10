@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Connect — Digital Campus Ecosystem</title>
+    <meta name="description"
+        content="Campus Connect is the all-in-one digital campus ecosystem platform that connects students, faculty, and administrators for collaboration, opportunities, and growth." />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236C5CE7'/><text y='24' x='4' font-family='Arial' font-size='20' fill='white'>S</text></svg>" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/home.css" />
+</head>
+
+<body>
+
+    <!-- ═══ NAVBAR ═══ -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="navbar-brand">
+            <div class="brand-icon"><span class="material-symbols-outlined">school</span></div>
+            <span class="brand-text">CampusConnect</span>
+        </a>
+        <ul class="navbar-menu" id="nav-menu">
+            <li class="nav-item float-item delay-1"><a href="index.html" class="nav-link">Home</a></li>
+            <li class="nav-item float-item delay-2"><a href="about.html" class="nav-link">About</a></li>
+            <li class="nav-item float-item delay-3"><a href="students.html" class="nav-link">Students</a></li>
+            <li class="nav-item float-item delay-4"><a href="startups.html" class="nav-link">Startups</a></li>
+            <li class="nav-item float-item delay-5"><a href="communities.html" class="nav-link">Communities</a></li>
+            <li class="nav-item float-item delay-6"><a href="events.html" class="nav-link">Events</a></li>
+            <li class="nav-item float-item delay-7"><a href="careers.html" class="nav-link">Careers</a></li>
+            <li class="nav-item float-item delay-8"><a href="admin.html" class="nav-link">Admin</a></li>
+            <li class="nav-item float-item delay-9"><a href="platform.html" class="nav-link">Platform</a></li>
+            <li class="nav-item float-item delay-10"><a href="contact.html"
+                    class="nav-link navbar-cta hover-glow shine-effect">Enquire Now</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ═══ HERO ═══ -->
+    <section class="hero" id="hero">
+        <canvas id="hero-canvas"></canvas>
+
+        <!-- Background orbs -->
+        <div class="bg-orb bg-orb-1" data-parallax="0.15"></div>
+        <div class="bg-orb bg-orb-2" data-parallax="0.25"></div>
+        <div class="bg-orb bg-orb-3" data-parallax="0.1"></div>
+
+        <!-- Rotating rings -->
+        <div class="hero-shape" style="width:600px;height:600px;top:-200px;right:-200px;animation-duration:25s;"></div>
+        <div class="hero-shape animate-float"
+            style="width:400px;height:400px;bottom:-100px;left:10%;animation-duration:18s;animation-direction:reverse;">
+        </div>
+
+        <div class="container">
+            <div class="hero-layout">
+                <div class="hero-content">
+                    <div class="hero-badge reveal hover-float">
+                        <span class="badge-dot"></span>
+                        Now available for all institutions
+                    </div>
+                    <h1 class="hero-title reveal delay-1">
+                        <span class="line1">Connecting Every</span>
+                        <span class="line2 gradient-text">Campus Digitally</span>
+                        <span class="line3">One unified platform for the entire campus ecosystem</span>
+                    </h1>
+                    <p class="hero-desc reveal delay-2">
+                        Campus Connect unifies students, faculty, administrators, and startups in one intelligent
+                        digital ecosystem — powering collaboration, opportunities, and campus life at scale.
+                    </p>
+                    <div class="hero-cta reveal delay-3">
+                        <a href="contact.html" class="btn btn-primary hover-glow shine-effect"><span
+                                class="material-symbols-outlined">rocket_launch</span> Get a Free Demo</a>
+                        <a href="about.html" class="btn btn-secondary hover-float">Explore Features <span
+                                class="material-symbols-outlined"
+                                style="font-size: 1.1em; margin-left: 4px;">arrow_forward</span></a>
+                    </div>
+                    <div class="hero-trust reveal delay-4">
+                        <div class="trust-avatars">
+                            <div class="trust-avatar"><span class="material-symbols-outlined"
+                                    style="font-size:1.1rem">person</span></div>
+                            <div class="trust-avatar"><span class="material-symbols-outlined"
+                                    style="font-size:1.1rem">school</span></div>
+                            <div class="trust-avatar"><span class="material-symbols-outlined"
+                                    style="font-size:1.1rem">group</span></div>
+                            <div class="trust-avatar"><span class="material-symbols-outlined"
+                                    style="font-size:1.1rem">rocket_launch</span></div>
+                        </div>
+                        <p class="trust-text"><strong>50,000+</strong> campus members already connected</p>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal-right delay-2">
+                    <div style="position:relative;">
+                        <div class="hero-mockup">
+                            <div class="mockup-bar">
+                                <span class="mockup-dot mockup-dot-r"></span>
+                                <span class="mockup-dot mockup-dot-y"></span>
+                                <span class="mockup-dot mockup-dot-g"></span>
+                            </div>
+                            <!-- Mini Dashboard Preview -->
+                            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;">
+                                <div class="dashboard-widget" style="padding:1rem;">
+                                    <div>
+                                        <div class="widget-title" style="font-size:0.7rem;">Active Students</div>
+                                        <div class="widget-value" style="font-size:1.5rem;">12,847</div>
+                                    </div>
+                                    <div class="sub-stats-grid" style="margin: 8px 0;">
+                                        <div class="sub-stat-item"
+                                            style="padding-bottom: 0.2rem; border-color: rgba(255,255,255,0.05);">
+                                            <span class="sub-stat-label" style="font-size:0.6rem;">Engineering</span>
+                                            <span class="sub-stat-value" style="font-size:0.7rem;">6,420</span>
+                                        </div>
+                                        <div class="sub-stat-item"
+                                            style="padding-bottom: 0.2rem; border-color: transparent;">
+                                            <span class="sub-stat-label" style="font-size:0.6rem;">Business</span>
+                                            <span class="sub-stat-value" style="font-size:0.7rem;">3,150</span>
+                                        </div>
+                                    </div>
+                                    <div class="widget-badge" style="font-size:0.65rem;margin-top:auto;">↑ 18.5%</div>
+                                </div>
+                                <div class="dashboard-widget" style="padding:1rem;">
+                                    <div>
+                                        <div class="widget-title" style="font-size:0.7rem;">Opportunities</div>
+                                        <div class="widget-value" style="font-size:1.5rem;">3,240</div>
+                                    </div>
+                                    <div class="sub-stats-grid" style="margin: 8px 0;">
+                                        <div class="sub-stat-item"
+                                            style="padding-bottom: 0.2rem; border-color: rgba(255,255,255,0.05);">
+                                            <span class="sub-stat-label" style="font-size:0.6rem;">Internships</span>
+                                            <span class="sub-stat-value" style="font-size:0.7rem;">1,840</span>
+                                        </div>
+                                        <div class="sub-stat-item"
+                                            style="padding-bottom: 0.2rem; border-color: transparent;">
+                                            <span class="sub-stat-label" style="font-size:0.6rem;">Full-time</span>
+                                            <span class="sub-stat-value" style="font-size:0.7rem;">1,400</span>
+                                        </div>
+                                    </div>
+                                    <div class="widget-badge" style="font-size:0.65rem;margin-top:auto;">↑ 24%</div>
+                                </div>
+                            </div>
+                            <div class="dashboard-widget" style="padding:1rem;margin-bottom:12px;">
+                                <div
+                                    style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                                    <span class="widget-title" style="font-size:0.7rem;">Campus Engagement</span>
+                                    <span style="font-size:0.7rem;color:var(--mint-green);">92%</span>
+                                </div>
+                                <div class="progress-bar" style="margin-bottom: 12px;">
+                                    <div class="progress-fill" data-width="92%" style="width:0"></div>
+                                </div>
+
+                                <div style="margin-bottom:12px;">
+                                    <div
+                                        style="font-size:0.65rem; color:var(--white-60); margin-bottom:6px; text-transform:uppercase; letter-spacing:0.5px;">
+                                        Activity Breakdown</div>
+                                    <div style="display:flex; flex-direction:column; gap:6px;">
+                                        <div style="display:flex; align-items:center; gap:8px;">
+                                            <span class="material-symbols-outlined"
+                                                style="font-size:0.9rem; color:var(--neon-blue);">group</span>
+                                            <div style="flex:1;">
+                                                <div
+                                                    style="display:flex; justify-content:space-between; font-size:0.65rem; margin-bottom:2px;">
+                                                    <span>Student Logins</span>
+                                                    <span>88%</span>
+                                                </div>
+                                                <div class="progress-bar" style="height:4px; margin:0;">
+                                                    <div class="progress-fill" data-width="88%"
+                                                        style="width:88%; background:var(--neon-blue);"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div style="display:flex; align-items:center; gap:8px;">
+                                            <span class="material-symbols-outlined"
+                                                style="font-size:0.9rem; color:var(--electric-purple-light);">forum</span>
+                                            <div style="flex:1;">
+                                                <div
+                                                    style="display:flex; justify-content:space-between; font-size:0.65rem; margin-bottom:2px;">
+                                                    <span>Forum Posts</span>
+                                                    <span>64%</span>
+                                                </div>
+                                                <div class="progress-bar" style="height:4px; margin:0;">
+                                                    <div class="progress-fill" data-width="64%"
+                                                        style="width:64%; background:var(--electric-purple-light);">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div style="display:flex; align-items:center; gap:8px;">
+                                            <span class="material-symbols-outlined"
+                                                style="font-size:0.9rem; color:var(--mint-green);">event</span>
+                                            <div style="flex:1;">
+                                                <div
+                                                    style="display:flex; justify-content:space-between; font-size:0.65rem; margin-bottom:2px;">
+                                                    <span>Event RSVPs</span>
+                                                    <span>75%</span>
+                                                </div>
+                                                <div class="progress-bar" style="height:4px; margin:0;">
+                                                    <div class="progress-fill" data-width="75%"
+                                                        style="width:75%; background:var(--mint-green);"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="sub-stats-grid"
+                                    style="display:grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; padding-top:8px; border-top:1px solid var(--white-05);">
+                                    <div class="sub-stat-item"
+                                        style="border:none; padding:0; flex-direction:column; align-items:flex-start;">
+                                        <span class="sub-stat-label" style="font-size:0.6rem;">Daily Active</span>
+                                        <span class="sub-stat-value" style="font-size:0.8rem;">8,450</span>
+                                    </div>
+                                    <div class="sub-stat-item"
+                                        style="border:none; padding:0; flex-direction:column; align-items:flex-start;">
+                                        <span class="sub-stat-label" style="font-size:0.6rem;">Weekly Active</span>
+                                        <span class="sub-stat-value" style="font-size:0.8rem;">11,200</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="display:flex;gap:8px;">
+                                <div class="tag tag-purple" style="font-size:0.7rem;">📅 Events: 48</div>
+                                <div class="tag tag-mint" style="font-size:0.7rem;">🚀 Startups: 23</div>
+                                <div class="tag tag-coral" style="font-size:0.7rem;">💼 Jobs: 180</div>
+                            </div>
+                        </div>
+
+                        <!-- Floating notifications -->
+                        <div class="hero-notification notif-1">
+                            <div class="notif-icon card-icon-coral"><span
+                                    class="material-symbols-outlined">campaign</span></div>
+                            <div class="notif-content">
+                                <div class="notif-title">Annual Tech Fest 2025</div>
+                                <div class="notif-sub">Register by March 15 • 2,400 registered</div>
+                            </div>
+                        </div>
+                        <div class="hero-notification notif-2">
+                            <div class="notif-icon card-icon-blue"><span class="material-symbols-outlined">work</span>
+                            </div>
+                            <div class="notif-content">
+                                <div class="notif-title">Amazon SDE Internship</div>
+                                <div class="notif-sub">Matched to your profile • Apply now</div>
+                            </div>
+                        </div>
+                        <div class="hero-notification notif-3">
+                            <div class="notif-icon card-icon-purple"><span
+                                    class="material-symbols-outlined">rocket_launch</span></div>
+                            <div class="notif-content">
+                                <div class="notif-title">EduBot AI is recruiting!</div>
+                                <div class="notif-sub">Priya's startup needs a UI designer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PLATFORM OVERVIEW ═══ -->
+    <section class="overview-section" id="overview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Who It's For</span>
+                <h2 class="reveal delay-1">Built for the <span class="gradient-text">Entire Campus</span></h2>
+                <p class="reveal delay-2">One platform connecting every stakeholder in the campus ecosystem — from
+                    freshman to founder.</p>
+            </div>
+            <div class="user-type-grid">
+                <div class="user-type-card student reveal delay-1 hover-float">
+                    <span class="user-icon"><span class="material-symbols-outlined">school</span></span>
+                    <h3>Students</h3>
+                    <p style="font-size:0.9rem;color:var(--white-60);margin-bottom:1rem;">Discover opportunities, build
+                        startups, showcase skills, and connect with peers.</p>
+                    <div class="user-count">35K+</div>
+                    <p style="font-size:0.75rem;color:var(--white-30);">active students</p>
+                </div>
+                <div class="user-type-card faculty reveal delay-2 hover-float">
+                    <span class="user-icon"><span class="material-symbols-outlined">co_present</span></span>
+                    <h3>Faculty</h3>
+                    <p style="font-size:0.9rem;color:var(--white-60);margin-bottom:1rem;">Publish resources, mentor
+                        students, manage courses, and track engagement.</p>
+                    <div class="user-count">2,400+</div>
+                    <p style="font-size:0.75rem;color:var(--white-30);">faculty members</p>
+                </div>
+                <div class="user-type-card admin reveal delay-3 hover-float">
+                    <span class="user-icon"><span class="material-symbols-outlined">admin_panel_settings</span></span>
+                    <h3>Admins</h3>
+                    <p style="font-size:0.9rem;color:var(--white-60);margin-bottom:1rem;">Manage the campus digitally —
+                        events, announcements, placements, and more.</p>
+                    <div class="user-count">850+</div>
+                    <p style="font-size:0.75rem;color:var(--white-30);">administrators</p>
+                </div>
+                <div class="user-type-card startup reveal delay-4 hover-float">
+                    <span class="user-icon"><span class="material-symbols-outlined">rocket_launch</span></span>
+                    <h3>Startups</h3>
+                    <p style="font-size:0.9rem;color:var(--white-60);margin-bottom:1rem;">Build teams, pitch ideas,
+                        access mentors, and connect with investors on campus.</p>
+                    <div class="user-count">320+</div>
+                    <p style="font-size:0.75rem;color:var(--white-30);">campus startups</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FEATURES ═══ -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Features</span>
+                <h2 class="reveal delay-1">Everything Your Campus <span class="gradient-text">Needs</span></h2>
+                <p class="reveal delay-2">A comprehensive suite of tools crafted for modern campus life.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal delay-1 hover-float">
+                    <div class="card-icon card-icon-purple"><span class="material-symbols-outlined">newspaper</span>
+                    </div>
+                    <h3>Personalized Feed</h3>
+                    <p>AI-curated campus news, events, opportunities, and updates tailored to each student's interests
+                        and academic profile.</p>
+                </div>
+                <div class="feature-card reveal delay-2 hover-float">
+                    <div class="card-icon card-icon-blue"><span class="material-symbols-outlined">work</span></div>
+                    <h3>Career Opportunities</h3>
+                    <p>Discover internships, jobs, and projects from top companies, directly connected to your college
+                        placement cell.</p>
+                </div>
+                <div class="feature-card reveal delay-3 hover-float">
+                    <div class="card-icon card-icon-coral"><span class="material-symbols-outlined">rocket_launch</span>
+                    </div>
+                    <h3>Startup Hub</h3>
+                    <p>Build on-campus startups, form co-founder teams, track milestones, and pitch to investors and
+                        alumni.</p>
+                </div>
+                <div class="feature-card reveal delay-1 hover-float">
+                    <div class="card-icon card-icon-mint"><span class="material-symbols-outlined">groups</span></div>
+                    <h3>Campus Groups</h3>
+                    <p>Join clubs, study circles, interest communities, and professional groups — all in a single
+                        networked space.</p>
+                </div>
+                <div class="feature-card reveal delay-2 hover-float">
+                    <div class="card-icon card-icon-purple"><span
+                            class="material-symbols-outlined">calendar_today</span></div>
+                    <h3>Events Platform</h3>
+                    <p>Discover, register for, and manage workshops, hackathons, seminars, and cultural fests with ease.
+                    </p>
+                </div>
+                <div class="feature-card reveal delay-3 hover-float">
+                    <div class="card-icon card-icon-blue"><span
+                            class="material-symbols-outlined">workspace_premium</span></div>
+                    <h3>Certifications</h3>
+                    <p>Earn verifiable digital credentials for campus achievements, course completions, and event
+                        participation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ STATS ═══ -->
+    <section class="stats-section" id="stats">
+        <div class="bg-orb"
+            style="width:400px;height:400px;background:var(--electric-purple);top:-100px;left:-100px;opacity:0.1;"
+            data-parallax="0.2">
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Impact</span>
+                <h2 class="reveal delay-1">Numbers That <span class="gradient-text">Speak</span></h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card reveal delay-1 hover-float">
+                    <span class="stat-icon"><span class="material-symbols-outlined">school</span></span>
+                    <div class="stat-number" data-target="50000" data-suffix="+">0</div>
+                    <div class="stat-label">Students Enrolled</div>
+                </div>
+                <div class="stat-card reveal delay-2 hover-float">
+                    <span class="stat-icon"><span class="material-symbols-outlined">account_balance</span></span>
+                    <div class="stat-number" data-target="120" data-suffix="+">0</div>
+                    <div class="stat-label">Colleges Onboarded</div>
+                </div>
+                <div class="stat-card reveal delay-3 hover-float">
+                    <span class="stat-icon"><span class="material-symbols-outlined">work</span></span>
+                    <div class="stat-number" data-target="8500" data-suffix="+">0</div>
+                    <div class="stat-label">Opportunities Posted</div>
+                </div>
+                <div class="stat-card reveal delay-4 hover-float">
+                    <span class="stat-icon"><span class="material-symbols-outlined">rocket_launch</span></span>
+                    <div class="stat-number" data-target="320" data-suffix="+">0</div>
+                    <div class="stat-label">Active Startups</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CTA ═══ -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-inner">
+                <span class="section-label reveal">Ready to Transform?</span>
+                <h2 class="reveal delay-1">Your Campus <span class="gradient-text">Deserves More</span></h2>
+                <p class="reveal delay-2">Join 120+ institutions already using Campus Connect to build smarter, more
+                    connected campuses.</p>
+                <div class="cta-buttons reveal delay-3">
+                    <a href="students.html" class="btn btn-primary hover-glow shine-effect"><span
+                            class="material-symbols-outlined" style="font-size: 1.1em;">auto_awesome</span> Explore
+                        Features</a>
+                    <a href="contact.html" class="btn btn-secondary hover-float">For Colleges <span
+                            class="material-symbols-outlined"
+                            style="font-size: 1.1em; margin-left: 4px;">arrow_forward</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer class="footer">
+        <div class="footer-gradient"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="navbar-brand" style="margin-bottom:0.5rem;">
+                        <div class="brand-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem;color:white">school</span></div>
+                        <span class="brand-text"
+                            style="font-size:1.4rem;font-family:var(--font-heading);font-weight:800;">CampusConnect</span>
+                    </div>
+                    <p class="brand-desc">The all-in-one digital campus ecosystem connecting students, faculty, admins,
+                        and startups in a unified network.</p>
+                    <div class="footer-social">
+                        <div class="social-icon hover-float" title="X">X</div>
+                        <div class="social-icon hover-float" title="LinkedIn">in</div>
+                        <div class="social-icon hover-float" title="Instagram"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem">photo_camera</span></div>
+                        <div class="social-icon hover-float" title="YouTube"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem">play_circle</span></div>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="students.html">Student Experience</a></li>
+                        <li><a href="startups.html">Startup Hub</a></li>
+                        <li><a href="communities.html">Communities</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Institution</h4>
+                    <ul class="footer-links">
+                        <li><a href="admin.html">Admin Dashboard</a></li>
+                        <li><a href="platform.html">Multi-College</a></li>
+                        <li><a href="contact.html">Enquiry</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@campusconnect.io">hello@campusconnect.io</a></li>
+                        <li><a href="#">+91 98765 43210</a></li>
+                        <li><a href="#">Bengaluru, India</a></li>
+                        <li><a href="contact.html">Partnership Inquiry</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 CampusConnect Technologies Pvt. Ltd. All rights reserved.</p>
+                <div style="display:flex;gap:1.5rem;">
+                    <a href="#" style="font-size:0.85rem;color:var(--white-30);transition:color 0.2s ease;"
+                        onmouseover="this.style.color='var(--white)'"
+                        onmouseout="this.style.color='var(--white-30)'">Privacy Policy</a>
+                    <a href="#" style="font-size:0.85rem;color:var(--white-30);transition:color 0.2s ease;"
+                        onmouseover="this.style.color='var(--white)'"
+                        onmouseout="this.style.color='var(--white-30)'">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Communities — Campus Connect</title>
+    <meta name="description"
+        content="Join clubs, study groups, and interest communities through Campus Connect's vibrant campus community platform." />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236C5CE7'/><text y='24' x='4' font-family='Arial' font-size='20' fill='white'>S</text></svg>" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="navbar-brand">
+            <div class="brand-icon"><span class="material-symbols-outlined">school</span></div><span
+                class="brand-text">CampusConnect</span>
+        </a>
+        <ul class="navbar-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="students.html" class="nav-link">Students</a></li>
+            <li><a href="startups.html" class="nav-link">Startups</a></li>
+            <li><a href="communities.html" class="nav-link">Communities</a></li>
+            <li><a href="events.html" class="nav-link">Events</a></li>
+            <li><a href="careers.html" class="nav-link">Careers</a></li>
+            <li><a href="admin.html" class="nav-link">Admin</a></li>
+            <li><a href="platform.html" class="nav-link">Platform</a></li>
+            <li><a href="contact.html" class="nav-link navbar-cta">Enquire Now</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger"
+            aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+
+    <section class="page-hero">
+        <div class="bg-orb bg-orb-1" style="background:var(--mint-green);opacity:0.1;"></div>
+        <div class="bg-orb bg-orb-2"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="section-label reveal">Community Hub</span>
+                <h1 class="reveal delay-1">Find Your <span class="gradient-text">Campus Tribe</span></h1>
+                <p class="reveal delay-2">Clubs, study circles, interest groups, and professional communities — all in
+                    one dynamic social campus space.</p>
+                <div style="display:flex;gap:2rem;justify-content:center;margin-top:2.5rem;flex-wrap:wrap;"
+                    class="reveal delay-3">
+                    <div style="text-align:center;">
+                        <div class="stat-number" data-target="1200" data-suffix="+">0</div>
+                        <div class="stat-label">Active Communities</div>
+                    </div>
+                    <div style="text-align:center;">
+                        <div class="stat-number" data-target="45000" data-suffix="+">0</div>
+                        <div class="stat-label">Community Members</div>
+                    </div>
+                    <div style="text-align:center;">
+                        <div class="stat-number" data-target="5800" data-suffix="+">0</div>
+                        <div class="stat-label">Posts per Week</div>
+                    </div>
+                    <div style="text-align:center;">
+                        <div class="stat-number" data-target="340" data-suffix="+">0</div>
+                        <div class="stat-label">Events Monthly</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMMUNITY CATEGORIES -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Categories</span>
+                <h2 class="reveal delay-1">Every Interest, <span class="gradient-text">One Platform</span></h2>
+            </div>
+            <div class="tab-nav reveal">
+                <button class="tab-btn active" data-category="all">All</button>
+                <button class="tab-btn" data-category="tech">Tech</button>
+                <button class="tab-btn" data-category="arts">Arts</button>
+                <button class="tab-btn" data-category="sports">Sports</button>
+            </div>
+
+            <!-- Community Grid -->
+            <div id="community-grid">
+                <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;">
+                    <div class="community-card reveal delay-1" data-category="tech">
+                        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+                            <div
+                                style="font-size:2rem;width:52px;height:52px;border-radius:14px;background:rgba(108,92,231,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <span class="material-symbols-outlined"
+                                    style="color:var(--electric-purple-light)">terminal</span>
+                            </div>
+                            <div>
+                                <h3 style="font-size:1.05rem;margin-bottom:0.2rem;">CodeCraft Club</h3>
+                                <div class="tag tag-purple" style="font-size:0.7rem;">Tech</div>
+                            </div>
+                        </div>
+                        <p style="font-size:0.88rem;margin-bottom:1rem;">Weekly coding challenges, DSA workshops, and
+                            competitive programming training for all levels.</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span
+                                style="font-size:0.82rem;color:var(--white-60); display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined" style="font-size: 1rem;">group</span> 2,340
+                                members</span>
+                            <button class="btn btn-primary" style="padding:0.4rem 1rem;font-size:0.8rem;">Join</button>
+                        </div>
+                    </div>
+                    <div class="community-card reveal delay-2" data-category="tech">
+                        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+                            <div
+                                style="font-size:2rem;width:52px;height:52px;border-radius:14px;background:rgba(0,194,255,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <span class="material-symbols-outlined" style="color:var(--neon-blue)">smart_toy</span>
+                            </div>
+                            <div>
+                                <h3 style="font-size:1.05rem;margin-bottom:0.2rem;">AI/ML Society</h3>
+                                <div class="tag tag-blue" style="font-size:0.7rem;">Tech</div>
+                            </div>
+                        </div>
+                        <p style="font-size:0.88rem;margin-bottom:1rem;">Explore machine learning, deep learning, and AI
+                            ethics through hands-on projects and research papers.</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span
+                                style="font-size:0.82rem;color:var(--white-60); display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined" style="font-size: 1rem;">group</span> 1,890
+                                members</span>
+                            <button class="btn btn-primary" style="padding:0.4rem 1rem;font-size:0.8rem;">Join</button>
+                        </div>
+                    </div>
+                    <div class="community-card reveal delay-3" data-category="arts">
+                        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+                            <div
+                                style="font-size:2rem;width:52px;height:52px;border-radius:14px;background:rgba(255,107,107,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <span class="material-symbols-outlined" style="color:var(--soft-coral)">palette</span>
+                            </div>
+                            <div>
+                                <h3 style="font-size:1.05rem;margin-bottom:0.2rem;">Design Guild</h3>
+                                <div class="tag tag-coral" style="font-size:0.7rem;">Arts</div>
+                            </div>
+                        </div>
+                        <p style="font-size:0.88rem;margin-bottom:1rem;">UI/UX, graphic design, and motion graphics —
+                            learn, collaborate, and build your creative portfolio.</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span
+                                style="font-size:0.82rem;color:var(--white-60); display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined" style="font-size: 1rem;">group</span> 980
+                                members</span>
+                            <button class="btn btn-primary" style="padding:0.4rem 1rem;font-size:0.8rem;">Join</button>
+                        </div>
+                    </div>
+                    <div class="community-card reveal delay-4" data-category="sports">
+                        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+                            <div
+                                style="font-size:2rem;width:52px;height:52px;border-radius:14px;background:rgba(46,213,115,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <span class="material-symbols-outlined"
+                                    style="color:var(--mint-green)">sports_basketball</span>
+                            </div>
+                            <div>
+                                <h3 style="font-size:1.05rem;margin-bottom:0.2rem;">Sports Council</h3>
+                                <div class="tag tag-mint" style="font-size:0.7rem;">Sports</div>
+                            </div>
+                        </div>
+                        <p style="font-size:0.88rem;margin-bottom:1rem;">Coordinate inter-college sports tournaments,
+                            fitness challenges, and athlete wellness programs.</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span
+                                style="font-size:0.82rem;color:var(--white-60); display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined" style="font-size: 1rem;">group</span> 3,100
+                                members</span>
+                            <button class="btn btn-primary" style="padding:0.4rem 1rem;font-size:0.8rem;">Join</button>
+                        </div>
+                    </div>
+                    <div class="community-card reveal delay-1" data-category="arts">
+                        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+                            <div
+                                style="font-size:2rem;width:52px;height:52px;border-radius:14px;background:rgba(108,92,231,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <span class="material-symbols-outlined"
+                                    style="color:var(--electric-purple-light)">photo_camera</span>
+                            </div>
+                            <div>
+                                <h3 style="font-size:1.05rem;margin-bottom:0.2rem;">Photography Club</h3>
+                                <div class="tag tag-purple" style="font-size:0.7rem;">Arts</div>
+                            </div>
+                        </div>
+                        <p style="font-size:0.88rem;margin-bottom:1rem;">Campus photography, photo walks, editing
+                            workshops, and annual gallery exhibitions.</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span
+                                style="font-size:0.82rem;color:var(--white-60); display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined" style="font-size: 1rem;">group</span> 720
+                                members</span>
+                            <button class="btn btn-primary" style="padding:0.4rem 1rem;font-size:0.8rem;">Join</button>
+                        </div>
+                    </div>
+                    <div class="community-card reveal delay-2" data-category="social">
+                        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1rem;">
+                            <div
+                                style="font-size:2rem;width:52px;height:52px;border-radius:14px;background:rgba(0,194,255,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <span class="material-symbols-outlined" style="color:var(--neon-blue)">eco</span>
+                            </div>
+                            <div>
+                                <h3 style="font-size:1.05rem;margin-bottom:0.2rem;">Green Campus</h3>
+                                <div class="tag tag-mint" style="font-size:0.7rem;">Social</div>
+                            </div>
+                        </div>
+                        <p style="font-size:0.88rem;margin-bottom:1rem;">Sustainability drives, carbon awareness
+                            programs, and campus eco-innovation projects.</p>
+                        <div style="display:flex;justify-content:space-between;align-items:center;">
+                            <span
+                                style="font-size:0.82rem;color:var(--white-60); display: flex; align-items: center; gap: 4px;"><span
+                                    class="material-symbols-outlined" style="font-size: 1rem;">group</span> 1,200
+                                members</span>
+                            <button class="btn btn-primary" style="padding:0.4rem 1rem;font-size:0.8rem;">Join</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMMUNITY FEATURES -->
+    <section style="background:var(--deep-indigo);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal">Features</span>
+                <h2 class="reveal delay-1">More Than Just a <span class="gradient-text">Group Chat</span></h2>
+            </div>
+            <div class="grid-3">
+                <div class="feature-card reveal delay-1">
+                    <div class="card-icon card-icon-purple"><span class="material-symbols-outlined">campaign</span>
+                    </div>
+                    <h3>Announcements & Feeds</h3>
+                    <p>Community admins can broadcast updates, resources, and events to all members instantly.</p>
+                </div>
+                <div class="feature-card reveal delay-2">
+                    <div class="card-icon card-icon-blue"><span class="material-symbols-outlined">calendar_today</span>
+                    </div>
+                    <h3>Community Events</h3>
+                    <p>Each community can host and manage its own events, workshops, and meetups on the platform.</p>
+                </div>
+                <div class="feature-card reveal delay-3">
+                    <div class="card-icon card-icon-mint"><span
+                            class="material-symbols-outlined">workspace_premium</span></div>
+                    <h3>Leaderboards</h3>
+                    <p>Gamified contribution tracking — recognize top members and most active participants every month.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer-gradient"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="navbar-brand" style="margin-bottom:0.5rem;">
+                        <div class="brand-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem;color:white">school</span></div><span class="brand-text"
+                            style="font-size:1.4rem;font-family:var(--font-heading);font-weight:800;">CampusConnect</span>
+                    </div>
+                    <p class="brand-desc">Connecting campus communities across India.</p>
+                    <div class="footer-social">
+                        <div class="social-icon">X</div>
+                        <div class="social-icon">in</div>
+                        <div class="social-icon"><span class="material-symbols-outlined"
+                                style="font-size:1.1rem">photo_camera</span></div>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="students.html">Students</a></li>
+                        <li><a href="startups.html">Startups</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Institution</h4>
+                    <ul class="footer-links">
+                        <li><a href="admin.html">Admin</a></li>
+                        <li><a href="platform.html">Multi-College</a></li>
+                        <li><a href="contact.html">Enquiry</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@campusconnect.io">hello@campusconnect.io</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 CampusConnect Technologies Pvt. Ltd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
